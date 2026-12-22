@@ -62,3 +62,4 @@ Learn the filter envelope and key follow first. Set the Keyboard Follow amount s
 Arturia Mini V is a software recreation of the Moog Minimoog and is developed by Arturia. Moog and Minimoog are trademarks of their respective owner. This page is an independent write up and is not affiliated with or endorsed by Arturia.
 
 <!-- m:117faa9acc -->
+
